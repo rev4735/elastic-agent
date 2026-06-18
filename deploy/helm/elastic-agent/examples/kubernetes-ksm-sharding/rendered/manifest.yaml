@@ -11,7 +11,7 @@ metadata:
     app.kubernetes.io/part-of: kube-state-metrics
     app.kubernetes.io/name: kube-state-metrics
     app.kubernetes.io/instance: example
-    app.kubernetes.io/version: "2.16.0"
+    app.kubernetes.io/version: "2.19.1"
   name: kube-state-metrics
   namespace: default
 ---
@@ -484,7 +484,7 @@ metadata:
     app.kubernetes.io/part-of: kube-state-metrics
     app.kubernetes.io/name: kube-state-metrics
     app.kubernetes.io/instance: example
-    app.kubernetes.io/version: "2.16.0"
+    app.kubernetes.io/version: "2.19.1"
   name: kube-state-metrics
 rules:
 
@@ -799,7 +799,7 @@ metadata:
     app.kubernetes.io/part-of: kube-state-metrics
     app.kubernetes.io/name: kube-state-metrics
     app.kubernetes.io/instance: example
-    app.kubernetes.io/version: "2.16.0"
+    app.kubernetes.io/version: "2.19.1"
   name: kube-state-metrics
 roleRef:
   apiGroup: rbac.authorization.k8s.io
@@ -861,7 +861,7 @@ metadata:
     app.kubernetes.io/part-of: kube-state-metrics
     app.kubernetes.io/name: kube-state-metrics
     app.kubernetes.io/instance: example
-    app.kubernetes.io/version: "2.16.0"
+    app.kubernetes.io/version: "2.19.1"
 rules:
 - apiGroups:
   - ""
@@ -893,7 +893,7 @@ metadata:
     app.kubernetes.io/part-of: kube-state-metrics
     app.kubernetes.io/name: kube-state-metrics
     app.kubernetes.io/instance: example
-    app.kubernetes.io/version: "2.16.0"
+    app.kubernetes.io/version: "2.19.1"
 roleRef:
   apiGroup: rbac.authorization.k8s.io
   kind: Role
@@ -916,7 +916,7 @@ metadata:
     app.kubernetes.io/part-of: kube-state-metrics
     app.kubernetes.io/name: kube-state-metrics
     app.kubernetes.io/instance: example
-    app.kubernetes.io/version: "2.16.0"
+    app.kubernetes.io/version: "2.19.1"
   annotations:
     prometheus.io/scrape: 'true'
 spec:
@@ -1142,7 +1142,7 @@ metadata:
     app.kubernetes.io/part-of: kube-state-metrics
     app.kubernetes.io/name: kube-state-metrics
     app.kubernetes.io/instance: example
-    app.kubernetes.io/version: "2.16.0"
+    app.kubernetes.io/version: "2.19.1"
 spec:
   selector:
     matchLabels:      
@@ -1161,7 +1161,7 @@ spec:
         app.kubernetes.io/part-of: kube-state-metrics
         app.kubernetes.io/name: kube-state-metrics
         app.kubernetes.io/instance: example
-        app.kubernetes.io/version: "2.16.0"
+        app.kubernetes.io/version: "2.19.1"
       annotations:
       
         checksum/config: d86c07ea79de1388d0a81565edd84ba54f07ce89dc2d060514a1c744104e8f90
@@ -1195,7 +1195,7 @@ spec:
         - --pod=$(POD_NAME)
         - --pod-namespace=$(POD_NAMESPACE)
         imagePullPolicy: IfNotPresent
-        image: registry.k8s.io/kube-state-metrics/kube-state-metrics:v2.16.0
+        image: registry.k8s.io/kube-state-metrics/kube-state-metrics:v2.19.1
         ports:
         - containerPort: 8080
           name: "http"
